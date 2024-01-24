@@ -2,4 +2,4 @@ Welcome to the me wiki!
 
 --------
 
-做一个好的博客网站
+做一个好看的网站
